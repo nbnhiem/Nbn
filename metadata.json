@@ -1,0 +1,5 @@
+{
+  "name": "CPU Scheduler Visualizer Pro",
+  "description": "An advanced interactive tool to simulate and visualize various CPU scheduling algorithms including FCFS, SJF, SRTF, Priority, and Round Robin with detailed performance metrics and AI-driven insights.",
+  "requestFramePermissions": []
+}
